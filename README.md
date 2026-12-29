@@ -2,6 +2,14 @@
 
 A lightweight, native Windows desktop wallpaper and interactive To-Do widget inspired by Swiss editorial calendar posters.
 
+## Previews
+
+| December | August |
+| :---: | :---: |
+| ![December Preview](previews/december.png) | ![August Preview](previews/august.png) |
+
+![February Preview](previews/february.png)
+
 ## Features
 - **Daily Auto-Sync**: Automatically updates the date metadata (`Days`, `Weekends`, `Begins`/`Ends`, `Issue`, `Year`) and giant day number at midnight and on wake from sleep.
 - **Monthly Color Palettes**: 12 curated editorial palettes that transition automatically on the 1st of each month.
